@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+venv/
+*.pkl
+*.csv
+__pycache__/f
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files (optional - remove if you WANT to upload dataset)
+*.csv
+
+# Model files (usually large, avoid pushing)
+*.pkl
+*.joblib
+
+# Output folders
+output/
+output copy/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+venv/
+*.pkl
+*.csv
+Fakenews.zip
+__pycache__/git add .
